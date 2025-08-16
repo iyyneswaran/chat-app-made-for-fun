@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mr.Chat Login</title>
+    <link rel="stylesheet" href="/frontend/styles/style.css">
+
+    <!-- Nunito font -->
+    <link href="https://fonts.googleapis.com/css2?family=Nunito&display=swap" rel="stylesheet">
+
+    <!-- remix icon -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+
+</head>
+
+<style>
+    html,
+    body {
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        font-family: 'Nunito', sans-serif;
+        background-color: #f0f8ff;
+    }
+
+    body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .main-container {
+        width: 90%;
+        max-width: 400px;
+        background-color: #fff;
+        padding: 40px 30px;
+        border-radius: 20px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+
+    .form-container {
+        color: #0a4f6b;
+    }
+
+    .main-container .headers {
+        text-align: center;
+        padding: 20px;
+    }
+
+    .main-container .headers img {
+        height: 40px;
+        width: 40px;
+        border-radius: 50%;
+        margin-top: 20px;
+    }
+
+    .main-container .headers h1 {
+        margin-bottom: 20px;
+        color: #0a4f6b;
+    }
+
+    .main-container .headers p {
+        color: #0a4f6b;
+        margin-bottom: 10px;
+    }
+
+    .main-container hr {
+        margin-bottom: 20px;
+        flex-grow: 1;
+        height: 1px;
+        background-color: #ccc;
+        border: none;
+    }
+
+    .form-container {
+        text-align: center;
+    }
+
+    .form-container form {
+        text-align: center;
+    }
+
+    .form-container form .form-group div {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .form-container form .form-group label {
+        display: block;
+        text-align: start;
+    }
+
+    .form-container form .form-group a {
+        color: #0a4f6b;
+    }
+
+    .form-container form .form-group input {
+        padding: 10px;
+        border: 1px solid #0a4f6b;
+        border-radius: 10px;
+        margin: 10px 0px 20px 0px;
+        width: 100%;
+        outline: none;
+    }
+
+    .login-btn {
+        width: 80%;
+        padding: 10px;
+        border: none;
+        border-radius: 10px;
+        background-color: #0a4f6b;
+        color: #fff;
+        cursor: pointer;
+    }
+
+    .seperator {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        gap: 10px;
+        margin: 30px 0;
+        position: relative;
+    }
+
+    .seperator hr {
+        flex-grow: 1;
+        height: 1px;
+        background-color: #ccc;
+        border: none;
+        margin: 0;
+    }
+
+    .seperator span {
+        font-weight: bold;
+        color: #0a4f6b;
+        background-color: #fff;
+        padding: 0 10px;
+        font-size: 14px;
+        line-height: 1;
+        position: relative;
+        top: 1px;
+    }
+
+    .form-container button {
+        cursor: pointer;
+        padding: 10px;
+        background-color: #fff;
+        border: 1px solid #0a4f6b;
+        border-radius: 10px;
+        width: 80%;
+    }
+
+    button i {
+        color: #0a4f6b;
+    }
+
+    .form-container div:last-child {
+        margin: 25px;
+    }
+
+    .form-container div:last-child span a {
+        color: #517b94;
+        font-weight: bold;
+    }
+
+    @media only screen and (min-width: 768px) {
+        .main-container {
+            padding: 40px;
+            border: 1px solid #999;
+            box-shadow: #999 0px 0px 10px;
+            border-radius: 20px;
+        }
+    }
+</style>
+
+<body>
+
+    <div class="main-container">
+        <div class="login-form">
+            <div class="headers">
+                <img src="/frontend/assets/logo.png" alt="logo">
+                <h1>Welcome to Mr.Chat</h1>
+                <p>Please log in using the form below</p>
+            </div>
+
+            <hr>
+
+            <div class="form-container">
+                <form action="">
+
+                    <div class="form-group">
+                        <label for="">Email</label>
+                        <input type="text" class="form-control" required placeholder="example@gmail.com">
+                    </div>
+
+                    <div class="form-group">
+                        <div>
+                            <label for="">Password</label>
+                            <a href="">Forgot Password?</a>
+                        </div>
+                        <input type="text" class="form-control" required placeholder="Password">
+                    </div>
+
+                    <input type="submit" class="login-btn" value="Log in">
+
+                </form>
+
+                <div class="seperator">
+                    <hr>
+                    <span>or</span>
+                    <hr>
+                </div>
+
+                <button>
+                    <i class="ri-google-fill"></i> Sign in with Google
+                </button>
+
+                <div>
+                    <p>Don't have an account? <span><a href="/frontend/views/register.html">Sign Up</a></span></p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
